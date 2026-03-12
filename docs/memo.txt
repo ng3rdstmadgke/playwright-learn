@@ -1,5 +1,0 @@
-```bash
-mkdir -p playwright-sample
-cd playwright-sample
-pnpm init
-```
